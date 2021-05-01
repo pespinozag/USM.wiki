@@ -31,11 +31,11 @@ La salida se representa con el mensaje: "Su cumpleaños es en" más el mes en in
 
 **Definir la función previo a su llamado**
 
-> NameError                                 Traceback (most recent call last)
-> <ipython-input-1-c81a3f294952> in <module>()
-> ----> 1 simple_func("17/10/1977")
+`NameError                                 Traceback (most recent call last)`
+`<ipython-input-1-c81a3f294952> in <module>()`
+ `----> 1 simple_func("17/10/1977")`
 
-NameError: name 'simple_func' is not defined
+`NameError: name 'simple_func' is not defined`
 
 **Usar los separadores definidos en la documentación**
 en este caso se uso "-" y el error es:
