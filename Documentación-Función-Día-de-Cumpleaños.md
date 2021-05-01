@@ -40,19 +40,19 @@ La salida se representa con el mensaje: "Su cumpleaños es en" más el mes en in
 **Usar los separadores definidos en la documentación**
 en este caso se uso "-" y el error es:
 
-> ---------------------------------------------------------------------------
-> ValueError                                Traceback (most recent call last)
-> <ipython-input-4-52b35e9325d4> in <module>()
-> ----> 1 simple_func("17-10-1977")
+` ---------------------------------------------------------------------------`
+ `ValueError                                Traceback (most recent call last)`
+ `<ipython-input-4-52b35e9325d4> in <module>()`
+ `----> 1 simple_func("17-10-1977")`
 
-> <ipython-input-2-a66275fe5133> in simple_func(fecha)
->       4 
->       5 def simple_func(fecha: str ) -> int:
-> ----> 6   day, month, year = fecha.split("/")
->       7   today = datetime.datetime.today()
->       8   bday = datetime.datetime.strptime(f"{day}/{month}/{today.year}", '%d/%m/%Y')
+ `<ipython-input-2-a66275fe5133> in simple_func(fecha)`
+       `4 `
+       `5 def simple_func(fecha: str ) -> int:`
+ `----> 6   day, month, year = fecha.split("/")`
+       `7   today = datetime.datetime.today()`
+       `8   bday = datetime.datetime.strptime(f"{day}/{month}/{today.year}", '%d/%m/%Y')`
 
-> ValueError: not enough values to unpack (expected 3, got 1)
+ `ValueError: not enough values to unpack (expected 3, got 1)`
 
 
 
