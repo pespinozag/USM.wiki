@@ -37,7 +37,7 @@ La salida se representa con el mensaje: "Su cumpleaños es en" más el mes en in
 
 NameError: name 'simple_func' is not defined
 
-**Usar los separadores definidos en la documnetación**
+**Usar los separadores definidos en la documentación**
 en este caso se uso "-" y el error es:
 
 > ---------------------------------------------------------------------------
