@@ -18,7 +18,7 @@ Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha:
 
 El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
 
-### Ejemplo de entrada
+### Ejemplo de llamada
 `simple_func("17/10/1977")`
 
 ## Salidas
