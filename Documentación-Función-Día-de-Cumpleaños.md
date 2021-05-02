@@ -19,7 +19,7 @@ Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha:
 El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
 
 ### Ejemplo de llamada
-`simple_func("17/10/1977")`
+`Days=simple_func("17/10/1977")`
 
 ## Salidas
 Las salidas de la función son:
@@ -34,6 +34,7 @@ Si el día que calculo la fecha es 02 de mayo de 2021 el resultado de la entrada
 > 168
 
 El resultado indica que faltan 168 días para la fecha de cumpleaños ingresada a la función.
+El número entero 168 es un dato retornado por la función y no es impreso en pantalla
 
 ## Funciones relacionadas
 Edad de persona a partir de la fecha de nacimiento. [Código](https://www.lawebdelprogramador.com/foros/Python/1647875-Edad-de-persona-a-partir-de-la-fecha-de-nacimiento.html#i1647905)
