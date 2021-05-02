@@ -7,11 +7,6 @@ Librerias (Python): datetime
 
 `import datetime`
 
-## Ejemplo
-
-simple_func("17/10/1977")
-
-
 ## Código fuente
 
 El código fuentes se encuentra disponible en: [Código fuente](https://colab.research.google.com/drive/1G8oSjev6IS1QKSRJfzEp0IIIXpYoT-0v#scrollTo=Us6Pk_nQfrTq)
@@ -21,7 +16,7 @@ Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha:
 El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
 Str es string en Python que representa texto.
 
-Ejemplo de entrada
+### Ejemplo de entrada
 `simple_func("17/10/1977")`
 
 ## Salidas
@@ -29,7 +24,7 @@ Las salidas de la función son:
 1.- Print de pantalla con mensaje: "Su cumpleaños es en" más el mes en inglés "October" 
 2.- Y el retorno del número calculado según la fecha ingresada en formato entero 
 
-Ejemplo de salida:
+### Ejemplo de salida
 Si el día que calculo la fecha es 02 de mayo de 2021 el resultado de la entrada a la función simple_func("17/10/1981") será:
 
 > Su cumpleaños es en October
