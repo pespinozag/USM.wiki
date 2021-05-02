@@ -12,14 +12,14 @@ Librerias (Python): datetime
 El código fuentes se encuentra disponible en: [Código fuente](https://colab.research.google.com/drive/1G8oSjev6IS1QKSRJfzEp0IIIXpYoT-0v#scrollTo=Us6Pk_nQfrTq)
 
 ## Entradas
-Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha: str )`
+Parámetro que recibe la función es "fecha" de tipo "str". `simple_func(fecha: str )`
 
 "str": string en Python que representa texto.
 
 El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
 
 ### Ejemplo de llamada
-`Days=simple_func("17/10/1977")`
+`days=simple_func("17/10/1977")`
 
 ## Salidas
 Las salidas de la función son:
