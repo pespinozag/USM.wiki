@@ -13,7 +13,9 @@ El código fuentes se encuentra disponible en: [Código fuente](https://colab.re
 
 ## Entradas
 Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha: str )`
+
 El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
+
 Str es string en Python que representa texto.
 
 ### Ejemplo de entrada
