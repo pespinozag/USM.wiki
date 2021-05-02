@@ -1,5 +1,6 @@
 # Función Día de Cumpleaños
-La función calcula el día corrido del año asociado a la fecha de cumpleaños ingresada. Recibe el dato de fecha en el siguiente formarto DD/MM/AAAA.
+La función calcula la cantidad de días que faltan para la fecha seleccionada. La función recibe el dato de fecha en el siguiente formarto DD/MM/AAAA.
+La función está desarrollada en Python.
 
 ## Dependencias
 Librerias (Python): datetime
@@ -15,17 +16,32 @@ simple_func("17/10/1977")
 
 El código fuentes se encuentra disponible en: [Código fuente](https://colab.research.google.com/drive/1G8oSjev6IS1QKSRJfzEp0IIIXpYoT-0v#scrollTo=Us6Pk_nQfrTq)
 
+## Entradas
+Parámetro que recibe la función es "fecha" de clase "str". `simple_func(fecha: str )`
+El formato esperado es día, mes y año separado por "/", de esta forma: dd/mm/aaaa
+Str es string en Python que representa texto.
+
+Ejemplo de entrada
+`simple_func("17/10/1977")`
+
+## Salidas
+Las salidas de la función son:
+1.- Print de pantalla con mensaje: "Su cumpleaños es en" más el mes en inglés "October" 
+2.- Y el retorno del número calculado según la fecha ingresada en formato entero 
+
+Ejemplo de salida:
+Si el día que calculo la fecha es 02 de mayo de 2021 el resultado de la entrada a la función simple_func("17/10/1981") será:
+
+> Su cumpleaños es en October
+> 168
+
+El resultado indica que faltan 168 días para la fecha de cumpleaños ingresada a la función.
+
 ## Funciones relacionadas
 Edad de persona a partir de la fecha de nacimiento. [Código](https://www.lawebdelprogramador.com/foros/Python/1647875-Edad-de-persona-a-partir-de-la-fecha-de-nacimiento.html#i1647905)
 
 ## Información relacionada
 Documentación de manejo de fechas en python. [Fechas Python](https://codigofacilito.com/articulos/fechas-python)
-
-## Salidas
-La salida se representa con el mensaje: "Su cumpleaños es en" más el mes en inglés "October" y el número calculado según la fecha, como se muestra a continuación:
-
-> Su cumpleaños es en October
-> 168
 
 ## Errores comunes
 
