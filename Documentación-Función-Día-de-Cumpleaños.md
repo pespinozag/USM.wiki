@@ -1,5 +1,5 @@
 # Función Día de Cumpleaños
-La función calcula la cantidad de días que faltan para la fecha seleccionada. La función recibe el dato de fecha en el siguiente formarto DD/MM/AAAA.
+La función calcula la cantidad de días que faltan para la fecha de cumpleaños seleccionada. La función recibe el dato de fecha en el siguiente formarto DD/MM/AAAA.
 La función está desarrollada en Python.
 
 ## Dependencias
