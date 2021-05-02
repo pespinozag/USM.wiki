@@ -34,6 +34,7 @@ Si el día que calculo la fecha es 02 de mayo de 2021 el resultado de la entrada
 > 168
 
 El resultado indica que faltan 168 días para la fecha de cumpleaños ingresada a la función.
+
 El número entero 168 es un dato retornado por la función y no es impreso en pantalla
 
 ## Funciones relacionadas
