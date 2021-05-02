@@ -28,6 +28,7 @@ Las salidas de la función son:
 Si el día que calculo la fecha es 02 de mayo de 2021 el resultado de la entrada a la función simple_func("17/10/1981") será:
 
 > Su cumpleaños es en October
+
 > 168
 
 El resultado indica que faltan 168 días para la fecha de cumpleaños ingresada a la función.
