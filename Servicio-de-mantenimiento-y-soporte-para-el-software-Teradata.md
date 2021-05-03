@@ -20,10 +20,6 @@ Un problema se define como una falla de un producto (hardware o software) para c
 * Severidad 3: Un problema que tiene un impacto medio sobre el negocio; se requieren esfuerzos para resolverlo, los cuales pueden realizarse a lo largo de los varios días subsiguientes.
 * Severidad 4: Un problema que tiene un bajo impacto sobre las operaciones; no se requiere resolución a corto plazo; se necesita investigación adicional, información o aclaraciones sobre la documentación para tratar la cuestión.
 
-## Resumen del modelo de servicio
-
-![Modelo de soporte.jpg](c:\Users\pe185005\OneDrive - Teradata\Documents\Pao\MTI\MTI-481 Administración de Sistemas de computacion\Modelo de soporte.jpg)
-
 # SLA
 Los acuerdos de nivel de servicio entre Teradata y el cliente son:
 * Severidad 1: Respuesta remota en 30 minutos, Respuesta On-site 2 horas.
