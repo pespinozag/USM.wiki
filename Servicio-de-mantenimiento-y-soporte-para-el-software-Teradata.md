@@ -22,8 +22,8 @@ Un problema se define como una falla de un producto (hardware o software) para c
 
 ## Resumen del modelo de servicio
 
-![](Modelo de soporte.jpg)
-![](c:\Users\pe185005\OneDrive - Teradata\Documents\Pao\MTI\MTI-481 Administración de Sistemas de computacion\)
+
+
 # SLA
 Los acuerdos de nivel de servicio entre Teradata y el cliente son:
 * Severidad 1: Respuesta remota en 30 minutos, Respuesta On-site 2 horas.
