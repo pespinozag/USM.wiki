@@ -11,5 +11,13 @@ El servicio de mantenimiento y soporte posee las siguientes características:
 * Seguimiento de incidentes 24x7.
 * Enlace a documentos.
 
+## Problemas e Incidentes
+Un problema se define como una falla de un producto (hardware o software) para cumplir con la documentación a nivel del cliente vigente en un determinado momento. Generalmente, un problema se refiere a un producto que no está funcionando dentro de sus especificaciones particulares. Un incidente es una solicitud de servicios. A cada incidente se le debe asignar un nivel de severidad.
+
+## Severidad de los Incidentes
+* Severidad 1: Un sistema de misión crítica para el negocio ha dejado de funcionar, se ha corrompido o deteriorado tan severamente que se ha tornado inutilizable y se requiere atención inmediata para que el sistema vuelva a funcionar.
+* Severidad 2: El sistema funciona y está operando, pero existe un problema que tiene un impacto serio y constante a diario sobre el negocio, lo que requiere acción inmediata y esfuerzos urgentes para resolverlo.
+* Severidad 3: Un problema que tiene un impacto medio sobre el negocio; se requieren esfuerzos para resolverlo, los cuales pueden realizarse a lo largo de los varios días subsiguientes.
+* Severidad 4: Un problema que tiene un bajo impacto sobre las operaciones; no se requiere resolución a corto plazo; se necesita investigación adicional, información o aclaraciones sobre la documentación para tratar la cuestión
 
 
