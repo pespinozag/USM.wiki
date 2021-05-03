@@ -18,6 +18,19 @@ Un problema se define como una falla de un producto (hardware o software) para c
 * Severidad 1: Un sistema de misión crítica para el negocio ha dejado de funcionar, se ha corrompido o deteriorado tan severamente que se ha tornado inutilizable y se requiere atención inmediata para que el sistema vuelva a funcionar.
 * Severidad 2: El sistema funciona y está operando, pero existe un problema que tiene un impacto serio y constante a diario sobre el negocio, lo que requiere acción inmediata y esfuerzos urgentes para resolverlo.
 * Severidad 3: Un problema que tiene un impacto medio sobre el negocio; se requieren esfuerzos para resolverlo, los cuales pueden realizarse a lo largo de los varios días subsiguientes.
-* Severidad 4: Un problema que tiene un bajo impacto sobre las operaciones; no se requiere resolución a corto plazo; se necesita investigación adicional, información o aclaraciones sobre la documentación para tratar la cuestión
+* Severidad 4: Un problema que tiene un bajo impacto sobre las operaciones; no se requiere resolución a corto plazo; se necesita investigación adicional, información o aclaraciones sobre la documentación para tratar la cuestión.
+
+## SLA
+Los acuerdos de nivel de servicio entre Teradata y el cliente son:
+* Severidad 1: Respuesta remota en 30 minutos, Respuesta On-site 2 horas.
+* Severidad 2: Respuesta remota en 30 minutos, Respuesta On-site 4 horas.
+* Severidad 3: Respuesta remota en 1 hora, Respuesta On-site 4 horas.
+* Severidad 4: Respuesta remota en 2 horas, Respuesta On-site siguiente día hábil.
+
+Nota: Los SLAs comprometidos no tienen un acuerdo de multas entre el cliente y Teradata.
+
+## SLI
+A continuación se definen las métricas definidas para medir el servicio de mantenimiento y soporte:
+
 
 
