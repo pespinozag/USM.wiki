@@ -37,4 +37,8 @@ Ambas métricas medidas por: Cliente, Tipo de Severidad y por día.
 
 
 # SLO
+Los niveles de servicio objetivo son más exigentes a los definidos en los SLA, Teradata tiene como foco asegurar una excelencia en el servicio y para ello ha definido tiempos más exigentes para responder a sus clientes
+
+
+
 
