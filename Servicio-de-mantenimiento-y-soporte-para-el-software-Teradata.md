@@ -8,11 +8,12 @@ El servicio de mantenimiento y soporte posee las siguientes características:
 
 * “Teradata Access” es el portal de soporte y servicios 24x7 de Teradata basado en la web. https://access.teradata.com
 * Descarga de Software y parches.
+* Ingreso de incidentes y/o requerimientos.
 * Seguimiento de incidentes 24x7.
 * Enlace a documentos.
 
 ## Problemas e Incidentes
-Un problema se define como una falla de un producto (hardware o software) para cumplir con la documentación a nivel del cliente vigente en un determinado momento. Generalmente, un problema se refiere a un producto que no está funcionando dentro de sus especificaciones particulares. Un incidente es una solicitud de servicios. A cada incidente se le debe asignar un nivel de severidad.
+Un problema se define como una falla de un producto hardware o software necesario para cumplir con el servicio entregado al cliente. Generalmente, un problema se refiere a un producto que no está funcionando dentro de sus especificaciones particulares. Un incidente es una solicitud de servicios. A cada incidente el cliente solicita asignar un nivel de severidad que puede ser ajustado en base a los criterios acordado de severidades.
 
 ## Severidad de los Incidentes
 * Severidad 1: Un sistema de misión crítica para el negocio ha dejado de funcionar, se ha corrompido o deteriorado tan severamente que se ha tornado inutilizable y se requiere atención inmediata para que el sistema vuelva a funcionar.
