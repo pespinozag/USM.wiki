@@ -30,7 +30,10 @@ Los acuerdos de nivel de servicio entre Teradata y el cliente son:
 Nota: Los SLAs comprometidos no tienen un acuerdo de multas entre el cliente y Teradata.
 
 # SLI
-A continuación se definen las métricas definidas para medir el servicio de mantenimiento y soporte:
+Como objetivo Teradata quiere medir la experiencia de sus clientes con el servicio de mantenimiento y soporte, para ello se ha definido las siguientes métricas:
+* Tiempo de respuesta promedio en primer contacto con cliente medida en [hh:mm:ss]
+* Tiempo de resolución de incidente (incidente con estado cerrado) [hh:mm:ss]
+Ambas métricas medidas por: Cliente, Tipo de Severidad y por día.
 
 
 # SLO
