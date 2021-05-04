@@ -31,8 +31,8 @@ Nota: Los SLAs comprometidos no tienen un acuerdo de multas entre el cliente y T
 
 # SLI
 Como objetivo Teradata quiere medir la experiencia de sus clientes con el servicio de mantenimiento y soporte, para ello se ha definido las siguientes métricas:
-* % de respuestas remoto en tiempo
-* % de respuestas on-site en tiempo
+* SLI 1: % de respuestas remoto en tiempo
+* SLI 2: % de respuestas on-site en tiempo
 
 Ambas métricas medidas por: Cliente, Tipo de Severidad y por día.
 Para el cálculos de los SLIs se consideran los siguientes datos:
@@ -45,8 +45,8 @@ Para el cálculos de los SLIs se consideran los siguientes datos:
 Los niveles de servicio objetivo son más exigentes a los definidos en los SLA, Teradata tiene como foco asegurar una excelencia en el servicio y para ello ha definido tiempos más exigentes para responder a sus clientes.
 
 Se define los siguientes SLOs:
-* 99,5% respuestas remoto en tiempo
-* 99% respuestas on site en tiempo
+* Para SLI 1: 99,5% respuestas remoto en tiempo
+* Para SLI 2: 99% respuestas on site en tiempo
 
 Por Cliente, Tipo de Severidad y por día. 
 
