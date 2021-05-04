@@ -31,8 +31,9 @@ Nota: Los SLAs comprometidos no tienen un acuerdo de multas entre el cliente y T
 
 # SLI
 Como objetivo Teradata quiere medir la experiencia de sus clientes con el servicio de mantenimiento y soporte, para ello se ha definido las siguientes métricas:
-* Tiempo de respuesta promedio en primer contacto con cliente medida en [hh:mm:ss]
-* Tiempo de resolución de incidente (incidente con estado cerrado) [hh:mm:ss]
+* Tiempo de respuesta promedio a incidente en primer contacto con cliente, medida en [hh:mm:ss]
+* Tiempo de resolución de incidente (incidente con estado cerrado), medido en [hh:mm:ss]
+
 Ambas métricas medidas por: Cliente, Tipo de Severidad y por día.
 
 
